@@ -15,6 +15,26 @@ const inter = Inter({subsets:['latin'],variable:'--font-sans'});
 export const metadata: Metadata = {
   title: "Rent Nest",
   description: "Property Renter Services",
+  openGraph: {
+    title: "Rent Nest",
+    description: "Property Renter Services",
+    images: [
+      {
+        url: "https://github.com/mjh-shikder/Next-Portfolio-mjh/blob/master-branch/public/images/rentnest-1.png?raw=true",
+        width: 1200,
+        height: 630,
+        alt: "Rent Nest website preview",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Rent Nest",
+    description: "Property Renter Services",
+    images: [
+      "https://github.com/mjh-shikder/Next-Portfolio-mjh/blob/master-branch/public/images/rentnest-1.png?raw=true",
+    ],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
